@@ -1,11 +1,11 @@
 {
-  "version": "news-48255099486-1",
-  "buildTime": "2026-12-09T07:49:21.594Z",
-  "lastUpdate": "2026-12-09T07:49:21.594Z",
+  "version": "news-48535020893-1",
+  "buildTime": "2026-12-10T11:25:29.331Z",
+  "lastUpdate": "2026-12-10T11:25:29.331Z",
   "updateInterval": "每日北京时间07:30全量；10:00 PULSAR补更",
   "source": "unified-news-pipeline",
   "updated": true,
   "outcome": "updated",
-  "lastSourceSuccess": "2026-12-09T07:48:39.048Z",
+  "lastSourceSuccess": "2026-12-10T11:24:46.986Z",
   "mode": "full"
 }
