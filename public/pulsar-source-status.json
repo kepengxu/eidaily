@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-10T11:24:46.986Z",
+  "fetchedAt": "2026-12-11T12:11:54.199Z",
   "windowHours": 168,
   "lanes": {
     "ai": {
@@ -8,6 +8,10 @@
       "resources": [
         {
           "url": "https://sou350121.github.io/pulsar-web/ai-daily/",
+          "status": "ok"
+        },
+        {
+          "url": "https://sou350121.github.io/pulsar-web/ai-daily/2026-12-11",
           "status": "ok"
         },
         {
@@ -33,17 +37,20 @@
         {
           "url": "https://sou350121.github.io/pulsar-web/ai-daily/2026-12-05",
           "status": "ok"
-        },
-        {
-          "url": "https://sou350121.github.io/pulsar-web/ai-daily/2026-12-04",
-          "status": "ok"
         }
       ],
       "reports": [
         {
+          "reportDate": "2026-12-11",
+          "url": "https://sou350121.github.io/pulsar-web/ai-daily/2026-12-11",
+          "status": "new",
+          "count": 8,
+          "revision": 1
+        },
+        {
           "reportDate": "2026-12-10",
           "url": "https://sou350121.github.io/pulsar-web/ai-daily/2026-12-10",
-          "status": "new",
+          "status": "unchanged",
           "count": 6,
           "revision": 1
         },
@@ -81,13 +88,6 @@
           "status": "unchanged",
           "count": 9,
           "revision": 1
-        },
-        {
-          "reportDate": "2026-12-04",
-          "url": "https://sou350121.github.io/pulsar-web/ai-daily/2026-12-04",
-          "status": "unchanged",
-          "count": 8,
-          "revision": 1
         }
       ],
       "raw": 58,
@@ -95,18 +95,18 @@
       "changed": 1,
       "unchanged": 6,
       "reportDates": [
+        "2026-12-11",
         "2026-12-10",
         "2026-12-09",
         "2026-12-08",
         "2026-12-07",
         "2026-12-06",
-        "2026-12-05",
-        "2026-12-04"
+        "2026-12-05"
       ],
       "todayStatus": "published"
     },
     "vla": {
-      "status": "ok",
+      "status": "not_published",
       "directorySuccess": true,
       "resources": [
         {
@@ -136,17 +136,13 @@
         {
           "url": "https://sou350121.github.io/pulsar-web/vla/2026-12-05",
           "status": "ok"
-        },
-        {
-          "url": "https://sou350121.github.io/pulsar-web/vla/2026-12-04",
-          "status": "ok"
         }
       ],
       "reports": [
         {
           "reportDate": "2026-12-10",
           "url": "https://sou350121.github.io/pulsar-web/vla/2026-12-10",
-          "status": "new",
+          "status": "unchanged",
           "count": 30,
           "revision": 1
         },
@@ -184,18 +180,11 @@
           "status": "unchanged",
           "count": 4,
           "revision": 1
-        },
-        {
-          "reportDate": "2026-12-04",
-          "url": "https://sou350121.github.io/pulsar-web/vla/2026-12-04",
-          "status": "unchanged",
-          "count": 29,
-          "revision": 1
         }
       ],
-      "raw": 137,
-      "normalized": 137,
-      "changed": 1,
+      "raw": 108,
+      "normalized": 108,
+      "changed": 0,
       "unchanged": 6,
       "reportDates": [
         "2026-12-10",
@@ -203,14 +192,13 @@
         "2026-12-08",
         "2026-12-07",
         "2026-12-06",
-        "2026-12-05",
-        "2026-12-04"
+        "2026-12-05"
       ],
-      "todayStatus": "published"
+      "todayStatus": "not_published"
     }
   },
   "social": {
-    "fetchedAt": "2026-12-10T11:24:46.986Z",
+    "fetchedAt": "2026-12-11T12:11:54.199Z",
     "windowHours": 168,
     "lanes": {
       "vla": {
@@ -221,9 +209,9 @@
           }
         ],
         "raw": 28,
-        "normalized": 11,
+        "normalized": 9,
         "excluded": {
-          "old": 17
+          "old": 19
         },
         "status": "ok",
         "jsonDateRange": [
@@ -251,20 +239,20 @@
       }
     }
   },
-  "changedReports": 2,
+  "changedReports": 1,
   "directorySuccesses": 2,
   "processing": {
     "configuredModel": "glm-5.1-mini",
     "returnedModel": null,
     "modelMismatch": false,
-    "input": 206,
+    "input": 175,
     "ruleDuplicates": 0,
     "semanticDuplicates": 0,
     "rejected": 0,
     "retained": 0,
-    "candidates": 206,
+    "candidates": 175,
     "existingCandidates": 40,
-    "requests": 60,
+    "requests": 48,
     "fromCache": false,
     "state": "failed-raw-preserved",
     "limits": {
@@ -276,8 +264,8 @@
       "retries": 1
     },
     "lastError": "HTTP 503",
-    "pending": 206,
-    "batches": 30
+    "pending": 175,
+    "batches": 24
   },
   "published": {
     "vla": {
