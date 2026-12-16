@@ -1,13 +1,17 @@
 {
-  "fetchedAt": "2026-12-15T16:55:17.416Z",
+  "fetchedAt": "2026-12-16T10:14:59.264Z",
   "windowHours": 168,
   "lanes": {
     "ai": {
-      "status": "not_published",
+      "status": "ok",
       "directorySuccess": true,
       "resources": [
         {
           "url": "https://sou350121.github.io/pulsar-web/ai-daily/",
+          "status": "ok"
+        },
+        {
+          "url": "https://sou350121.github.io/pulsar-web/ai-daily/2026-12-16",
           "status": "ok"
         },
         {
@@ -33,9 +37,16 @@
       ],
       "reports": [
         {
+          "reportDate": "2026-12-16",
+          "url": "https://sou350121.github.io/pulsar-web/ai-daily/2026-12-16",
+          "status": "new",
+          "count": 8,
+          "revision": 1
+        },
+        {
           "reportDate": "2026-12-15",
           "url": "https://sou350121.github.io/pulsar-web/ai-daily/2026-12-15",
-          "status": "new",
+          "status": "unchanged",
           "count": 8,
           "revision": 1
         },
@@ -68,25 +79,30 @@
           "revision": 1
         }
       ],
-      "raw": 36,
-      "normalized": 36,
+      "raw": 44,
+      "normalized": 44,
       "changed": 1,
-      "unchanged": 4,
+      "unchanged": 5,
       "reportDates": [
+        "2026-12-16",
         "2026-12-15",
         "2026-12-14",
         "2026-12-13",
         "2026-12-11",
         "2026-12-10"
       ],
-      "todayStatus": "not_published"
+      "todayStatus": "published"
     },
     "vla": {
-      "status": "not_published",
+      "status": "ok",
       "directorySuccess": true,
       "resources": [
         {
           "url": "https://sou350121.github.io/pulsar-web/vla/",
+          "status": "ok"
+        },
+        {
+          "url": "https://sou350121.github.io/pulsar-web/vla/2026-12-16",
           "status": "ok"
         },
         {
@@ -116,9 +132,16 @@
       ],
       "reports": [
         {
+          "reportDate": "2026-12-16",
+          "url": "https://sou350121.github.io/pulsar-web/vla/2026-12-16",
+          "status": "new",
+          "count": 28,
+          "revision": 1
+        },
+        {
           "reportDate": "2026-12-15",
           "url": "https://sou350121.github.io/pulsar-web/vla/2026-12-15",
-          "status": "new",
+          "status": "unchanged",
           "count": 1,
           "revision": 1
         },
@@ -158,11 +181,12 @@
           "revision": 1
         }
       ],
-      "raw": 121,
-      "normalized": 121,
+      "raw": 149,
+      "normalized": 149,
       "changed": 1,
-      "unchanged": 5,
+      "unchanged": 6,
       "reportDates": [
+        "2026-12-16",
         "2026-12-15",
         "2026-12-14",
         "2026-12-13",
@@ -170,11 +194,11 @@
         "2026-12-11",
         "2026-12-10"
       ],
-      "todayStatus": "not_published"
+      "todayStatus": "published"
     }
   },
   "social": {
-    "fetchedAt": "2026-12-15T16:55:17.416Z",
+    "fetchedAt": "2026-12-16T10:14:59.264Z",
     "windowHours": 168,
     "lanes": {
       "vla": {
@@ -184,15 +208,15 @@
             "status": "ok"
           }
         ],
-        "raw": 44,
-        "normalized": 13,
+        "raw": 46,
+        "normalized": 15,
         "excluded": {
           "old": 31
         },
         "status": "ok",
         "jsonDateRange": [
           "2026-11-27",
-          "2026-12-15"
+          "2026-12-16"
         ]
       },
       "ai": {
@@ -221,14 +245,14 @@
     "configuredModel": "glm-5.1-mini",
     "returnedModel": null,
     "modelMismatch": false,
-    "input": 170,
+    "input": 208,
     "ruleDuplicates": 0,
     "semanticDuplicates": 0,
     "rejected": 0,
     "retained": 0,
-    "candidates": 170,
+    "candidates": 208,
     "existingCandidates": 40,
-    "requests": 54,
+    "requests": 66,
     "fromCache": false,
     "state": "failed-raw-preserved",
     "limits": {
@@ -240,8 +264,8 @@
       "retries": 1
     },
     "lastError": "HTTP 503",
-    "pending": 170,
-    "batches": 27
+    "pending": 208,
+    "batches": 33
   },
   "published": {
     "vla": {
